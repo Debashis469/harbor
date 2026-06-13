@@ -1,0 +1,20 @@
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    container_name: harbor-clickhouse
+    restart: unless-stopped
+
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+
+    environment:
+      CLICKHOUSE_DB: harbor
+      CLICKHOUSE_USER: harbor
+      CLICKHOUSE_PASSWORD: harbor123
+
+    volumes:
+      - harbor-clickhouse-data:/var/lib/clickhouse
+
+volumes:
+  harbor-clickhouse-data:

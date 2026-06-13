@@ -1,0 +1,43 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+coverage/
+
+# Runtime logs
+*.log
+*.err.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Certificates and private keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+**/certs/*.pem
+**/secrets/**
+
+# Cloud credentials
+.aws/
+credentials
+config
+service-account*.json
+
+# Local editor/system files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json

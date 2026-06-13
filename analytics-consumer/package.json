@@ -1,0 +1,27 @@
+{
+  "name": "analytics-consumer",
+  "version": "1.0.0",
+  "description": "Harbor analytics consumer for ingesting Kafka events into ClickHouse.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "harbor",
+    "analytics",
+    "kafka",
+    "clickhouse"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@clickhouse/client": "^1.11.0",
+    "dotenv": "^17.4.2",
+    "kafkajs": "^2.2.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
